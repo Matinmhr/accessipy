@@ -1,0 +1,13 @@
+name: accessipy
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - geopandas
+  - rasterio
+  - osmnx
+  - networkx
+  - scipy
+  - numpy
+  - matplotlib
+  - jupyterlab

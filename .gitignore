@@ -1,0 +1,27 @@
+# Large real data and generated results (see README > Data)
+data/
+outputs/
+
+# Cached OSM downloads, if written outside data/
+cache/
+*.graphml
+*.osm.pbf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments and editors
+.venv/
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
