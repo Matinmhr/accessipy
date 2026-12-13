@@ -1,0 +1,9 @@
+# Too large for GitHub (over 100 MB): keep these files locally in Data/
+Data/population.gpkg
+Data/pop_clipped.tif
+Data/pop_clipped.tif.aux.xml
+
+# Generated results and Python cache
+outputs/
+__pycache__/
+*.py[cod]
